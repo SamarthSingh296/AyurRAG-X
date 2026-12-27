@@ -1,6 +1,6 @@
 🧠 AyurRAG-X — Panchakarma Decision Support System
 An evidence-based clinical decision support application for Panchakarma therapy, built to assist Ayurveda doctors. AyurRAG-X uses Retrieval-Augmented Generation (RAG) over classical Ayurveda texts to generate recommendations grounded in source passages, rather than relying on the language model's memory alone.
-<!-- TODO: Add 2–3 screenshots of the Streamlit app and a sample recommendation here.
+
 
 🚀 Features
 Evidence-based recommendations grounded in classical Ayurveda sources
